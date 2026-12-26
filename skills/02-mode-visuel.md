@@ -40,4 +40,6 @@
 
 ## L'anti-pattern vécu
 
-*(enrichissement en cours)*
+Ce skill a été construit en atelier, sans incident unique derrière lui : c'est la leçon de plusieurs sessions de déconstruction de prompts visuels, testées en alternance sur les mêmes modèles. Le schéma qui revenait : le LLM répond à une demande de visuel par une description directe (l'objet, le style, l'ambiance) sans jamais poser la physique de la scène. Résultat : un rendu propre et vide, immédiatement identifiable comme généré.
+
+La règle qui en est sortie : avant d'écrire un mot de prompt, répondre à trois questions techniques (angle de prise de vue, source de lumière physique, imperfection texturale). C'est une posture de travail plus qu'une leçon d'accident : elle se vérifie à chaque session visuelle, pas par un RETEX daté.
